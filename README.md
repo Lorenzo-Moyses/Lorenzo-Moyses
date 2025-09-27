@@ -1,16 +1,14 @@
-## Hi there 👋
+# Lorenzo Moyses
 
-<!--
-**Lorenzo-Moyses/Lorenzo-Moyses** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dev em formação — interesse: **Desenvolvimento Web & Ciência de Dados**  
+Stack principal: JavaScript · Node.js · React · Python · SQL · Git · Docker básico
 
-Here are some ideas to get you started:
+## Projetos em destaque
+- **Minimercado Safira** — Vitrine de produtos (HTML/CSS/JS). Link: github.com/Lorenzo-Moyses/minimercado-Safira  
+- **Aventura da Moeda Mágica** — Jogo textual em JavaScript (POO). Link: github.com/Lorenzo-Moyses/aventura-moeda-magica  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contato
+- LinkedIn: www.linkedin.com/in/lorenzo-tedesco-042b1224a  
+- E-mail: tedescomlorenzo@gmail.com
+
+> Disponível para estágio/vaga júnior — fuso UTC−3
